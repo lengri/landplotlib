@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["landplotlib"]
+
+[tool.setuptools.package-data]
+"pyLSD" = ["*.mat"]
+
+[project]
+name = "landplotlib"
+version = "0.0.1"
+authors = [
+  { name = "Lennart Grimm" }
+]
+description = "Some useful wrappers around matplotlib and landlab."
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = [
+  "numpy",
+  "matplotlib",
+  "landlab"
+]
